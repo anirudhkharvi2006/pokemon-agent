@@ -1,0 +1,57 @@
+Whimsicott @ Focus Sash  
+Ability: Prankster  
+EVs: 252 HP / 4 SpA / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Tailwind  
+- Taunt  
+- Energy Ball  
+- Protect  
+
+Mienshao @ Life Orb  
+Ability: Regenerator  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Fake Out  
+- High Jump Kick  
+- Rock Slide  
+- U-turn  
+
+Archeops @ Flying Gem  
+Ability: Defeatist  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Acrobatics  
+- Rock Slide  
+- Earthquake  
+- Protect  
+
+Krookodile @ Choice Scarf  
+Ability: Intimidate  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Earthquake  
+- Crunch  
+- Rock Slide  
+- Brick Break  
+
+Eelektross @ Expert Belt  
+Ability: Levitate  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Modest Nature  
+IVs: 0 Atk  
+- Volt Switch  
+- Thunderbolt  
+- Flamethrower  
+- Thunder Wave  
+
+Vanilluxe @ Icy Rock  
+Ability: Ice Body  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Calm Nature  
+IVs: 0 Atk  
+- Icy Wind  
+- Blizzard  
+- Hail  
+- Protect  
+
