@@ -1,0 +1,58 @@
+Gigalith @ Smooth Rock  
+Ability: Sturdy  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Brave Nature  
+IVs: 0 Spe  
+- Sandstorm  
+- Rock Slide  
+- Stone Edge  
+- Protect  
+
+Excadrill @ Life Orb  
+Ability: Sand Rush  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Drill Run  
+- Rock Slide  
+- Iron Head  
+- Protect  
+
+Amoonguss @ Sitrus Berry  
+Ability: Regenerator  
+EVs: 252 HP / 100 Def / 156 SpD  
+Sassy Nature  
+IVs: 0 Spe  
+- Rage Powder  
+- Spore  
+- Giga Drain  
+- Protect  
+
+Jellicent @ Leftovers  
+Ability: Water Absorb  
+EVs: 252 HP / 4 Def / 252 SpD  
+Calm Nature  
+IVs: 0 Atk  
+- Scald  
+- Shadow Ball  
+- Recover  
+- Trick Room  
+
+Scrafty @ Chople Berry  
+Ability: Intimidate  
+EVs: 252 HP / 4 Atk / 252 SpD  
+Careful Nature  
+- Fake Out  
+- Drain Punch  
+- Crunch  
+- Ice Punch  
+
+Chandelure @ Fire Gem  
+Ability: Flash Fire  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Heat Wave  
+- Shadow Ball  
+- Energy Ball  
+- Protect  
+
