@@ -5,4 +5,4 @@ logs/
 .pytest_cache/
 .ipynb_checkpoints/
 *.db
-.DS_Store
+.DS_Storevenv/
